@@ -1,7 +1,7 @@
 # TutorLedger (课酬记) Privacy Policy
 
 **Effective Date:** August 3, 2026  
-**Last Updated:** August 3, 2026
+**Last Updated:** November 20, 2026
 
 The operator of the mobile application **TutorLedger** (课酬记) (“we,” “us,” or “our”) respects your privacy. This Privacy Policy explains how information related to your use of the App is handled.
 
@@ -22,11 +22,11 @@ TutorLedger is a **local-first** tool for individual tutors to record lessons, p
 In the current version:
 
 - **No account registration or login** with us  
-- **No backend server** operated by us for storing your lesson or student data  
-- **No advertising SDKs**, no analytics SDKs, and no crash-reporting SDKs integrated by us  
-- **No iCloud / CloudKit sync** of App content (planned only as a possible future option; not enabled now)
+- **No cloud copy of your ledger.** Students, lessons, bills, and packages are not synced to a TutorLedger account, and we cannot restore that ledger for you  
+- **No advertising SDKs** and no in-app purchases  
+- **No iCloud / CloudKit sync** of App content
 
-Core data stays **on your device**.
+Your ledger stays **on your device**. The App does send limited usage and diagnostic information to us and to Google Firebase, as described in Section 4. That information is not a backup of your ledger.
 
 ---
 
@@ -40,7 +40,7 @@ To provide the App’s features, the following categories of information may be 
 - Package purchase / deduction history  
 - App preferences (default lesson duration, duration shortcuts, currency symbol, onboarding completion, last export time)
 
-**We do not receive this content on our servers.** It generally does not leave your device except as described in Section 4.
+The full ledger does not leave your device except as described in Section 4. Lesson notes and void reasons are stored only on your device and are not included in the diagnostics described below.
 
 We do **not** require your government ID, payment card number, contacts, photos, microphone, camera, or precise location to use the App.
 
@@ -60,9 +60,33 @@ If you enable Apple device backups (including iCloud Backup), App data stored on
 
 If you open Privacy Policy, Terms of Service, or Support links from the App, your device may use the network to load those pages in Safari or another browser. Hosting providers (e.g. GitHub) may process standard technical logs under their own policies.
 
-### 4.4 System network prompts (China region devices)
+### 4.4 Usage diagnostics sent to us
 
-On some devices sold in mainland China, iOS may show a system dialog about **wireless data** use. TutorLedger does not request networking for core features; any such prompt is a system control, not a request by us to upload your lesson data.
+When the App is used normally, it sends usage events to a server we operate at **https://wzwhyq.com**. We use these events to see which features are used and to read feedback you choose to submit. We do not use them for advertising, and we do not sell them.
+
+An event can include:
+
+- An Apple-provided device identifier for this developer, used to tell one device from another. It can stay the same across reinstalls while at least one of our apps remains on the device  
+- An installation identifier created by the App and stored on the device  
+- App version, event time, screen name, and whether the App is showing demo data  
+- For actions you take: the student name you entered, billing mode, grade, subjects, unit price, package hours, lesson subject, lesson type, duration, amount, whether a lesson was marked paid immediately, bill period, bill status, lesson count, and payment method  
+- Reminder settings you save (type, lead time, and whether the event was added to Reminders)  
+- The text you submit in **Feedback**, up to 500 characters  
+
+We do **not** send lesson notes, bill notes, or void reasons in these events. Sending an event does not upload your database, and we cannot rebuild your ledger from it.
+
+### 4.5 Firebase Analytics and Crashlytics
+
+The App also uses **Google Firebase Analytics** and **Firebase Crashlytics**, provided by Google.
+
+- Analytics receives the same kinds of usage events described in Section 4.4. Text in an event parameter is limited to 100 characters; longer feedback is split into pieces so it can be read back together, up to 500 characters.  
+- Crashlytics receives crash and error reports, the app version, and a short context label for the action that failed (for example, exporting from the home screen). It does not receive your ledger.
+
+Google’s privacy policy is at https://policies.google.com/privacy. Firebase’s privacy information is at https://firebase.google.com/support/privacy.
+
+### 4.6 System network prompts (China region devices)
+
+On some devices sold in mainland China, iOS may show a system dialog about **wireless data** use. That dialog is a system control. The App uses the network for the diagnostics in Sections 4.4 and 4.5, and when you open a legal or support link.
 
 ---
 
@@ -73,7 +97,8 @@ Information stored by the App on your device is used only to:
 1. Provide lesson logging, student management, billing, package tracking, and statistics  
 2. Remember your preferences (duration defaults, currency symbol, onboarding)  
 3. Generate CSV files when you choose to export or share  
-4. Comply with law where applicable  
+4. Understand which features are used, diagnose crashes, and read feedback you submit  
+5. Comply with law where applicable  
 
 We **do not sell** your personal information. We **do not** use your student or billing content for advertising.
 
@@ -87,23 +112,26 @@ The App is distributed through the **Apple App Store**. Apple may process inform
 
 The current version does **not** offer in-app purchases.
 
-### 6.2 No ad / analytics SDKs
+### 6.2 Diagnostics
 
-The current version does **not** integrate Google AdMob, Firebase Analytics, Crashlytics, or similar third-party advertising or analytics SDKs.
+We do **not** integrate advertising SDKs such as Google AdMob.
+
+We do integrate **Firebase Analytics** and **Firebase Crashlytics**, and we operate the usage-event endpoint at **https://wzwhyq.com**, as described in Section 4. Access to the usage records on our server is limited to us.
 
 ---
 
 ## 7. Storage, Security, and Retention
 
-- **Local storage:** Data remains on your device until you delete it in the App, clear App data, or uninstall the App (subject to iOS backup behavior).  
-- **Security:** Keep your device locked and up to date. Because data is local-first, anyone with unlocked access to your device may access App content.  
-- **Backup responsibility:** We strongly recommend regular CSV export before changing phones or resetting a device. We are not responsible for loss caused by device failure, OS updates, accidental deletion, or missing backups, except as required by law.
+- **Local storage:** Your ledger remains on your device until you delete it in the App, clear App data, or uninstall the App (subject to iOS backup behavior).  
+- **Usage records:** Events described in Section 4 are kept on our server and by Google for as long as we need them to understand app usage, diagnose problems, and handle feedback. We delete them when they are no longer needed, or sooner if you ask us to delete records we can reasonably associate with your request.  
+- **Security:** Keep your device locked and up to date. Anyone with unlocked access to your device may access App content. We restrict access to the usage records stored on our server.  
+- **Backup responsibility:** We strongly recommend regular CSV export before changing phones or resetting a device. We are not responsible for loss caused by device failure, OS updates, accidental deletion, or missing backups, except as required by law. Usage events are not a backup, and we cannot restore your ledger from them.
 
 ---
 
 ## 8. Children
 
-We do not knowingly collect personal information from children under **14** (or the higher age required in your region) through our servers, because we do not operate user accounts or a content backend. Guardians who use the App to keep tutoring records for minors should understand that such records are stored on the guardian’s device and may appear in device backups or in files the guardian chooses to share.
+We do not offer the App directly to children, and we do not ask children to create an account. A tutor may enter a minor’s name, subject, and lesson amount. Those fields can be included in a usage event described in Section 4. The rest of that minor’s record stays on the tutor’s device unless the tutor exports or backs it up.
 
 If you believe we have received personal information about a child through our contact email that should be deleted, contact us and we will assist promptly.
 
@@ -113,15 +141,15 @@ If you believe we have received personal information about a child through our c
 
 Depending on your location, you may have rights regarding personal data. For TutorLedger’s current architecture:
 
-- Most data is under **your device control**—you can edit or delete students/lessons/bills in the App, export CSV, or uninstall the App.  
-- We do not maintain a cloud copy of your lesson ledger.  
-- For questions or requests related to this Policy, email us below; we will respond within a reasonable time (typically within 30 days).
+- Your ledger is under **your device control**. You can edit or delete students, lessons, and bills in the App, export CSV, or uninstall the App.  
+- We do not keep a cloud copy of your lesson ledger.  
+- To ask us to delete usage events or feedback we can reasonably associate with you, email us below. We will respond within a reasonable time (typically within 30 days).
 
 ---
 
 ## 10. International Transfers
 
-Because the App does not upload your ledger to our servers, we do not transfer your student/lesson content internationally. If you open hosted legal pages or share exported files, those third parties may process data under their own rules and locations.
+Your ledger is not uploaded to us as a database. Usage events in Section 4.4 are stored on a server we operate. Firebase Analytics and Crashlytics may process diagnostic data in the United States and other countries where Google operates. If you open hosted legal pages or share exported files, those third parties may process data under their own rules and locations.
 
 ---
 
@@ -139,4 +167,4 @@ Questions about this Privacy Policy:
 
 ---
 
-**Reminder:** TutorLedger is designed so your tutoring and billing records stay on your device. Protect your device and export backups regularly.
+**Reminder:** Your tutoring ledger stays on your device. Protect your device and export backups regularly. Usage events described above are not a copy of that ledger.

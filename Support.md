@@ -1,6 +1,6 @@
 # Support – TutorLedger (课酬记)
 
-Last updated: 2026-08-03
+Last updated: 2026-11-20
 
 Thank you for using **TutorLedger** (课酬记). This page provides official support information to help you install, use, and troubleshoot the App.
 
@@ -18,8 +18,8 @@ Thank you for using **TutorLedger** (课酬记). This page provides official sup
 - Minimum OS: iOS 17.0+
 - Bundle ID: `com.Davy.TutorLedger`
 - No account registration is required
-- Data is stored **on your device** (SwiftData). The current version has **no iCloud sync** of App content
-- No advertising SDKs and no third-party analytics/crash SDKs in the current version
+- Your ledger is stored **on your device** (SwiftData). The current version has **no iCloud sync** and no account. We cannot restore the ledger for you
+- The App sends limited usage events to our server at https://wzwhyq.com and uses Firebase Analytics and Crashlytics. Details are in the Privacy Policy. There are no advertising SDKs
 - No in-app purchases in the current version
 - Languages: Simplified Chinese, Traditional Chinese, English (follows system language)
 
