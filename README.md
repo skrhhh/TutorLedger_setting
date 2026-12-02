@@ -4,8 +4,10 @@ Legal and support documents for the **TutorLedger** (课酬记) iOS app — App 
 
 | Document | File |
 |----------|------|
-| Privacy Policy | [Privacy-Policy.md](Privacy-Policy.md) |
-| Terms of Service (EULA) | [Terms-of-Service.md](Terms-of-Service.md) |
+| Privacy Policy (iOS) | [Privacy-Policy.md](Privacy-Policy.md) |
+| Terms of Service (iOS) | [Terms-of-Service.md](Terms-of-Service.md) |
+| Privacy Policy (Android) | [Privacy-Policy-Android.md](Privacy-Policy-Android.md) |
+| Terms of Service (Android) | [Terms-of-Service-Android.md](Terms-of-Service-Android.md) |
 | Support | [Support.md](Support.md) |
 
 ## Public URLs (for App Store Connect)
@@ -17,6 +19,8 @@ After this repo is published to GitHub `main` as `skrhhh/TutorLedger_setting`, u
 | **Privacy Policy URL** | `https://github.com/skrhhh/TutorLedger_setting/blob/main/Privacy-Policy.md` |
 | **Terms of Use (EULA)** | `https://github.com/skrhhh/TutorLedger_setting/blob/main/Terms-of-Service.md` |
 | **Support URL** | `https://github.com/skrhhh/TutorLedger_setting/blob/main/Support.md` |
+| **Android Privacy Policy URL** | `https://github.com/skrhhh/TutorLedger_setting/blob/main/Privacy-Policy-Android.md` |
+| **Android Terms of Use** | `https://github.com/skrhhh/TutorLedger_setting/blob/main/Terms-of-Service-Android.md` |
 
 Also put functional Privacy / Terms links in the App Description (or custom EULA field) as needed for App Store compliance.
 
@@ -26,7 +30,8 @@ Also put functional Privacy / Terms links in the App Description (or custom EULA
 |-------|-------|
 | App Store name (EN) | TutorLedger |
 | App Store name (ZH) | 课酬记 |
-| Bundle ID | `com.Davy.TutorLedger` |
+| Bundle ID (iOS) | `com.Davy.TutorLedger` |
+| Application ID (Android) | `com.wzwhyq.tutorledger` |
 | Category | Productivity |
 | Contact | 735596553@qq.com |
 
