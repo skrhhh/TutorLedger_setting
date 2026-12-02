@@ -14,13 +14,13 @@ Thank you for using **TutorLedger** (课酬记). This page provides official sup
 ## App Information
 
 - App name: TutorLedger / 课酬记
-- Platforms: iOS / iPadOS, and Android
+- Platforms: iOS / iPadOS, Android, and WeChat mini program
 - Minimum OS: iOS 17.0+; Android 8.0+
 - Bundle ID (iOS): `com.Davy.TutorLedger`
 - Application ID (Android): `com.wzwhyq.tutorledger`
 - No account registration is required
 - Your ledger is stored **on your device** (SwiftData). The current version has **no iCloud sync** and no account. We cannot restore the ledger for you
-- The iOS app sends limited usage events to our server at https://wzwhyq.com (`platform` = `ios`) and uses Firebase Analytics and Crashlytics. The Android app sends the same kind of events with `platform` = `android` and does not include Firebase. Details are in the platform Privacy Policy. There are no advertising SDKs
+- The iOS app sends limited usage events to our server at https://wzwhyq.com (`platform` = `ios`) and uses Firebase Analytics and Crashlytics. The Android app sends the same kind of events with `platform` = `android` and does not include Firebase. The WeChat mini program sends the same kind of events with `platform` = `miniprogram` and does not include Firebase. Details are in the platform Privacy Policy. There are no advertising SDKs
 - No in-app purchases in the current version
 - Languages: Simplified Chinese, Traditional Chinese, English (follows system language)
 
@@ -57,6 +57,8 @@ Thank you for using **TutorLedger** (课酬记). This page provides official sup
 - Terms of Service (iOS): https://github.com/skrhhh/TutorLedger_setting/blob/main/Terms-of-Service.md
 - Privacy Policy (Android): https://github.com/skrhhh/TutorLedger_setting/blob/main/Privacy-Policy-Android.md
 - Terms of Service (Android): https://github.com/skrhhh/TutorLedger_setting/blob/main/Terms-of-Service-Android.md
+- Privacy Policy (WeChat mini program): https://github.com/skrhhh/TutorLedger_setting/blob/main/Privacy-Policy-Miniprogram.md
+- Terms of Service (WeChat mini program): https://github.com/skrhhh/TutorLedger_setting/blob/main/Terms-of-Service-Miniprogram.md
 
 ## Refunds & Billing
 

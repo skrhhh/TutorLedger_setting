@@ -8,6 +8,8 @@ Legal and support documents for the **TutorLedger** (课酬记) iOS app — App 
 | Terms of Service (iOS) | [Terms-of-Service.md](Terms-of-Service.md) |
 | Privacy Policy (Android) | [Privacy-Policy-Android.md](Privacy-Policy-Android.md) |
 | Terms of Service (Android) | [Terms-of-Service-Android.md](Terms-of-Service-Android.md) |
+| Privacy Policy (WeChat mini program) | [Privacy-Policy-Miniprogram.md](Privacy-Policy-Miniprogram.md) |
+| Terms of Service (WeChat mini program) | [Terms-of-Service-Miniprogram.md](Terms-of-Service-Miniprogram.md) |
 | Support | [Support.md](Support.md) |
 
 ## Public URLs (for App Store Connect)
@@ -21,6 +23,8 @@ After this repo is published to GitHub `main` as `skrhhh/TutorLedger_setting`, u
 | **Support URL** | `https://github.com/skrhhh/TutorLedger_setting/blob/main/Support.md` |
 | **Android Privacy Policy URL** | `https://github.com/skrhhh/TutorLedger_setting/blob/main/Privacy-Policy-Android.md` |
 | **Android Terms of Use** | `https://github.com/skrhhh/TutorLedger_setting/blob/main/Terms-of-Service-Android.md` |
+| **Mini Program Privacy Policy URL** | `https://github.com/skrhhh/TutorLedger_setting/blob/main/Privacy-Policy-Miniprogram.md` |
+| **Mini Program Terms of Use** | `https://github.com/skrhhh/TutorLedger_setting/blob/main/Terms-of-Service-Miniprogram.md` |
 
 Also put functional Privacy / Terms links in the App Description (or custom EULA field) as needed for App Store compliance.
 
